@@ -1,0 +1,14 @@
+element,depends_on
+A,B
+A,C
+A,D
+C,H
+D,J
+E,F
+E,G
+F,J
+G,L
+H,I
+J,N
+J,M
+L,M
